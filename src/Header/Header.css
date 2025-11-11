@@ -1,0 +1,105 @@
+.header {
+    width: 100vw;
+    height: 60px;
+    padding: 20px 0 ;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #313131;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+    .header-left{
+        margin: 0 50px;
+        height: 100%;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+        .header-logo{
+            height: 40px;
+            width: 40px;
+        }
+
+        .header-title{
+            margin-left: 10px;
+            font-size: 28px;
+            font-weight: bold;
+            color: aliceblue;
+        }
+
+    .header-nav-menu-button-container{
+        margin: 0 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* outline: 10px solid red; */
+    }
+
+        .header-nav-menu-button-image{
+            height: 80px;
+            width: 80px;
+            cursor: pointer;
+        }
+
+    .header-nav-menu{
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 0vw;
+        height: 100vh;
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        background-color: #313131;
+        transition: 0.2s;
+        overflow: hidden;
+    }
+    .header-nav-menu.open{
+        right: 0;
+        width: 20vw;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+        .header-nav{
+            margin-top: 100px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+            .header-nav-list{
+                list-style-type: none;
+                padding: 0;
+                margin: 0;
+            }
+
+                .header-nav-item{
+                    margin-left: 20px;
+                    font-size: 18px;
+                    color: aliceblue;
+                    cursor: pointer;
+                }
+                .header-nav-item:hover{
+                    text-decoration: underline;
+                }
+    
+        #header-nav-close{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 32px;
+            font-weight: 800;
+            color: rgb(255, 255, 255);
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+        }
